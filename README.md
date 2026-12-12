@@ -6,13 +6,13 @@
 Demographic, geographic, payment/account, and services-level analysis with
 slicers for Monthly Charge Range and Marital Status.
 
-![Churn Analysis Summary Dashboard](image/dashboard_summary.png)
+![Churn Analysis Summary Dashboard](images/dashboard_summary.png)
 
 ### Page 2: Churn Prediction
 Profile of the 383 predicted churners among new joiners, plus a
 "Customers at Risk" table for proactive retention outreach.
 
-![Churn Prediction Dashboard](image/dashboard_prediction.png)
+![Churn Prediction Dashboard](images/dashboard_prediction.png)
 
 An end-to-end analytics project for a telecom company covering the full pipeline:
 **ETL in SQL Server → interactive Power BI dashboards → ML-based churn prediction.**
